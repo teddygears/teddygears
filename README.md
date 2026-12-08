@@ -1,29 +1,21 @@
-# 👋 Hi, I'm Tedd
+# Tedd Pepito
 
-**Automation Specialist** — I build systems that run themselves.
+**AI & Automation Engineer**
 
-I design, build, and operate production-grade automation pipelines using n8n,
-PostgreSQL, and custom tooling. I specialize in multi-channel messaging,
-event-driven architectures, and LLM-optimized developer tooling.
+I build AI assistants, CRM integrations, and production workflows. At Nao Now, I own the automation systems behind customer support, sales, marketing, and the student lifecycle.
 
----
+## Nao Now · Messaging CRM & AI Automation
 
-### 🔧 What I Work With
+- **Messaging CRM** brings customer messaging across KakaoTalk, SMS, and email into one place, with campaign approvals, send history, and delivery monitoring. [See the CRM](https://teddygears.github.io/#messaging-crm)
+- **Violet** is a customer support agent that checks lesson context, responds to families, and hands off cases to staff. [See the support example](https://teddygears.github.io/#violet)
+- **CRM AI assistant** helps staff find audiences, draft campaigns for approval, and review results. [See the CRM assistant](https://teddygears.github.io/#crm-ai)
+- **Sales automation** routes inquiries to reps, assigns leads, and flags missed follow-ups. [See the sales workflows](https://teddygears.github.io/#sales-ai)
+- **Campaign planning agent (prototype)** turns a campaign brief into a sequence of message drafts for staff to review. [See the prototype](https://teddygears.github.io/#campaign-agent)
 
-```
-Automation   → n8n, event-driven workflows, API integrations
-Messaging    → SMS, email, chat APIs
-Data         → PostgreSQL, SQLite, REST APIs
-Tooling      → Python, Node.js, CLI design, git
-```
+## Public code
 
-### 📌 Featured
+I built a Python CLI that indexes n8n workflows, traces data across integrations, and gives AI coding agents focused debugging context. [n8n Context Graph](https://github.com/teddygears/n8n-context-graph)
 
-- **Customer Lifecycle Engine** — Multi-phase journey automation with durable logging and health monitoring
-- **Context Graph CLI** — Python tool that indexes workflows into a searchable graph, reducing LLM token usage by 60–80%
-- **Event-Driven Messaging Cutover** — Phased migration from legacy to event-driven architecture
-- **Automation Health Monitor** — Production observability with automated gap detection
+I work primarily with n8n, PostgreSQL, Python, Next.js, and APIs.
 
-### 📫
-
-[Email](mailto:tedd.pepito89@gmail.com) · [LinkedIn](https://linkedin.com/in/tedd-pepito/) · [Portfolio](https://teddygears.github.io)
+[Portfolio](https://teddygears.github.io/) · [LinkedIn](https://www.linkedin.com/in/tedd-pepito/) · [Email](mailto:tedd.pepito89@gmail.com)
